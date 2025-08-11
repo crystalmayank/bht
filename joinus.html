@@ -1,0 +1,430 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+
+        <meta name="description" content="">
+        <meta name="author" content="">
+
+        <title>bht3</title>
+
+        <!-- CSS FILES -->        
+        <link href="css/bootstrap.min.css" rel="stylesheet">
+
+        <link href="css/bootstrap-icons.css" rel="stylesheet">
+
+        <link href="css/bht.css" rel="stylesheet">
+
+    </head>
+    
+    <body>
+        <nav class="navbar navbar-expand-lg  shadow-lg">
+            <div class="container">
+                <a class="navbar-brand" href="index.html">
+                    <img src="images/logo.png" class="logo img-fluid" alt="">
+                    <span>
+                        
+                        <small></small>
+                    </span>
+                </a>
+
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link" href="index.html">Home</a>
+                        </li>
+
+                        <li class="nav-item dropdown">
+                            <a class="nav-link click-scroll dropdown-toggle" href="#" id="navbarLightDropdownMenuLink" role="button" data-bs-toggle="dropdown" aria-expanded="false">Products</a>
+
+                            <ul class="dropdown-menu dropdown-menu-light" aria-labelledby="navbarLightDropdownMenuLink">
+                                <li><a class="dropdown-item" href="ReverseOsmosisSystems.html">Reverse Osmosis Systems (RO)</a></li>
+                                <li><a class="dropdown-item" href="UltraFiltrationPlant.html">Ultra Filtration Plant (UF)</a></li>
+                                <li><a class="dropdown-item" href="WaterTreatmentPlant.html">Water Treatment Plant (WTP)</a></li>
+                                <li><a class="dropdown-item" href="SewageTreatmentPlant.html">Sewage Treatment Plant (STP)</a></li>
+                                <li><a class="dropdown-item" href="EffluentTreatmentPlant.html">Effluent Treatment Plant (ETP)</a></li>
+                                <li><a class="dropdown-item" href="OtherWaterTreatmentPlant.html">Other Water Treatment Plant</a></li>
+                                <li><a class="dropdown-item" href="SwimmingPoolConstruction.html">Swimming Pool Construction</a></li>
+                                <li><a class="dropdown-item" href="WaterTreatmentComponents.html">Water Treatment Components</a></li>
+                                <li><a class="dropdown-item" href="WasteWaterTreatmentComponents.html">Waste Water Treatment Components</a></li>                                
+                                <li><a class="dropdown-item" href="SwimmingPoolComponents.html">Swimming Pool Components</a></li>
+                                <li><a class="dropdown-item"></a></li>
+                            </ul>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="about.html">About</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="contact.html">Contact</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="services.html">Services</a>
+                        </li>
+
+                        <li class="nav-item ms-3">
+                            <a class="nav-link custom-btn custom-border-btn btn" href="joinus.html">Join Us</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+
+        <main>
+            <section class="news-detail-header-section text-center">
+                <div class="section-overlay"></div>
+                <div class="container">
+                    <div class="row">
+                        <div class="col-lg-12 col-12">
+                            <h1 class="text-white">Join Us</h1>
+                            <!--<p class="text-white" style="font-size:1.2rem;opacity:0.95;">Become a trade partner with Blue Herbs Tech. Fill out the form below to apply and join our growing network.</p>-->
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section class="section-padding">
+                <div class="container">
+                    <div class="row mb-5 justify-content-center">
+                        <div class="col-lg-8 col-12 mx-auto">
+                            <div class="card shadow-sm p-4 h-100">
+                                
+                                <form class="custom-form donate-form" id="tradeForm" onsubmit="return sendTradeForm(event)">
+                                    <div class="row">
+                                        <h3 class="mb-5"><center>Trade Partner Application Form</center><hr></h3>
+                                        
+                                        <div class="col-lg-12 col-12">
+                                            <h5 class="mb-3">PARTNER TYPE</h5>
+                                        </div>
+
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="radio" name="partner_type" id="partner_type1" value="Retail Distributor" required>
+                                            <label class="form-check-label" for="partner_type1">Retail Distributor</label>
+                                        </div>
+
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="radio" name="partner_type" id="partner_type2" value="Retail Outlet">
+                                            <label class="form-check-label" for="partner_type2">Retail Outlet</label>
+                                        </div>
+
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="radio" name="partner_type" id="partner_type3" value="Direct Sales Dealer">
+                                            <label class="form-check-label" for="partner_type3">Marketing Partner</label>
+                                        </div>
+
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="radio" name="partner_type" id="partner_type4" value="Service Franchise">
+                                            <label class="form-check-label" for="partner_type4">Service Franchise</label>
+                                        </div>
+                                        <br>&nbsp;</br>
+                                        <div class="col-lg-12 col-12">
+                                            <h5 class="mt-1">FIRM INFORMATION</h5>
+                                        </div>
+
+                                        <div class="col-lg-6 col-12 mt-2">
+                                            <input type="text" name="firm_name" id="firm_name" class="form-control" placeholder="Firm Name" required>
+                                        </div>
+
+                                        <div class="col-lg-6 col-12 mt-2">
+                                            <input type="text" name="gst_no" id="gst_no" class="form-control" placeholder="GST No." required>
+                                        </div>
+                                        
+                                        <div class="col-lg-6 col-12 mt-2">
+                                            <input type="text" name="pan_no" id="pan_no" class="form-control" placeholder="PAN No." required>
+                                        </div>
+
+                                        <br>&nbsp;</br><br>&nbsp;</br>
+                                        <div class="col-lg-12 col-12">
+                                            <h5 class="mb-3">FIRM STATUS</h5>
+                                        </div>
+
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="radio" name="firm_status" id="firm_status1" value="Proprietorship" required>
+                                            <label class="form-check-label" for="firm_status1">Proprietorship</label>
+                                        </div>
+
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="radio" name="firm_status" id="firm_status2" value="Partnership">
+                                            <label class="form-check-label" for="firm_status2">Partnership</label>
+                                        </div>
+
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="radio" name="firm_status" id="firm_status3" value="Private Limited">
+                                            <label class="form-check-label" for="firm_status3">Private Limited</label>
+                                        </div>
+
+                                        <br>&nbsp;</br>
+                                        <div class="col-lg-12 col-12">
+                                            <h5 class="mt-1">CONTACT PERSON</h5>
+                                        </div>
+
+                                        <div class="col-lg-6 col-12 mt-2">
+                                            <input type="text" name="first_name" id="first_name" class="form-control" placeholder="First Name" required>
+                                        </div>
+
+                                        <div class="col-lg-6 col-12 mt-2">
+                                            <input type="text" name="last_name" id="last_name" class="form-control" placeholder="Last Name" required>
+                                        </div>
+                                        
+                                        <div class="col-lg-6 col-12 mt-2">
+                                            <input type="text" name="mobile_no" id="mobile_no" class="form-control" placeholder="Mobile No." required>
+                                        </div>
+                                        <div class="col-lg-6 col-12 mt-2">
+                                            <input type="email" name="email_id" id="email_id" class="form-control" placeholder="e-mail Id" required>
+                                        </div>
+
+                                        <br>&nbsp;</br>
+                                        <div class="col-lg-12 col-12">
+                                            <h5 class="mt-1">BUSINESS ADDRESS</h5>
+                                        </div>
+
+                                        <div class="col-lg-6 col-12 mt-2">
+                                            <input type="text" name="address" id="address" class="form-control" placeholder="Address" required>
+                                        </div>
+
+                                        <div class="col-lg-6 col-12 mt-2">
+                                            <input type="text" name="pin_code" id="pin_code" class="form-control" placeholder="PIN Code" required>
+                                        </div>
+                                        
+                                        <div class="col-lg-6 col-12 mt-2">
+                                            <input type="text" name="state" id="state" class="form-control" placeholder="State" required>
+                                        </div>
+                                        <div class="col-lg-6 col-12 mt-2">
+                                            <input type="text" name="city" id="city" class="form-control" placeholder="City" required>
+                                        </div>
+
+
+                                        <br>&nbsp;</br>
+                                        <div class="col-lg-12 col-12">
+                                            <h5 class="mt-1">CURRENT BUSINESS</h5>
+                                        </div>
+
+                                        <div class="col-lg-6 col-12 mt-2">
+                                            <input type="text" name="product_dealing" id="product_dealing" class="form-control" placeholder="Product Dealing With" required>
+                                        </div>
+
+                                        <div class="col-lg-6 col-12 mt-2">
+                                            <input type="text" name="sales_staff" id="sales_staff" class="form-control" placeholder="No. of Sales Staff" required>
+                                        </div>
+                                        
+                                        <div class="col-lg-6 col-12 mt-2 form-check-group">
+                                            <div class="input-group">
+                                                <span class="input-group-text" id="basic-addon1">₹</span>
+                                                
+                                                <input type="text" class="form-control" name="turnover" id="turnover" placeholder="Turnover" aria-label="Turnover" aria-describedby="basic-addon1">
+                                            </div>
+                                        </div>
+
+                                        <div class="col-lg-12 col-12">
+                                            <h5 class="mt-4 pt-1">BUSINESS TYPE</h5>
+                                        </div>
+
+                                        <div class="col-lg-12 col-12 mt-2">
+                                            <div class="form-check">
+                                                <input class="form-check-input" type="radio" name="business_type" id="business_type1" value="Sales" required>
+                                                <label class="form-check-label" for="business_type1">Sales</label>
+                                            </div>
+
+                                            <div class="form-check">
+                                                <input class="form-check-input" type="radio" name="business_type" id="business_type2" value="Service">
+                                                <label class="form-check-label" for="business_type2">Service</label>
+                                            </div>
+                                        </div>
+                                            
+                                            
+                                        <br>&nbsp;</br>
+                                        <div class="col-lg-12 col-12">
+                                            <h5 class="mt-1">PROPOSED INVESTMENT</h5>
+                                        </div>
+
+                                        <div class="col-lg-6 col-12 mt-2">
+                                            <input type="text" name="space_available" id="space_available" class="form-control" placeholder="Space Available (Sq.Ft.)" required>
+                                        </div>
+
+                                        
+                                        
+                                        <div class="col-lg-6 col-12 mt-2 form-check-group">
+                                            <div class="input-group">
+                                                <span class="input-group-text" id="basic-addon1">₹</span>
+                                                
+                                                <input type="text" class="form-control" name="investment_amount" id="investment_amount" placeholder="Investment Amount" aria-label="Investment Amount" aria-describedby="basic-addon1">
+                                            </div>
+                                        </div>
+
+                                            <br>&nbsp;</br>
+    
+                                            <div class="col-lg-12 col-12">
+                                                <h5 class="mt-4 pt-1">PROPERTY OWNERSHIP</h5>
+                                            </div>
+    
+                                            <div class="col-lg-12 col-12 mt-2">
+                                                <div class="form-check">
+                                                    <input class="form-check-input" type="radio" name="property_ownership" id="property_ownership1" value="Owned" required>
+                                                    <label class="form-check-label" for="property_ownership1">Owned</label>
+                                                </div>
+    
+                                                <div class="form-check">
+                                                    <input class="form-check-input" type="radio" name="property_ownership" id="property_ownership2" value="Rented">
+                                                    <label class="form-check-label" for="property_ownership2">Rented</label>
+                                                </div>
+                                            </div>
+                                        
+
+                                        
+
+                                        <div class="col-lg-12 col-12 mt-2">
+                                            <button type="submit" class="form-control mt-4">Submit</button>
+                                        </div>
+                                    </div>
+                                </form>
+                                <div id="thankYouMsg" style="display:none; font-size:1.5rem; color:green; text-align:center; margin-top:2rem;">Thanks for submitting this form</div>
+                                <script type="text/javascript">
+                                function sendTradeForm(e) {
+                                    e.preventDefault();
+                                    var form = document.getElementById('tradeForm');
+                                    var formData = new FormData(form);
+                                    var entries = {};
+                                    formData.forEach(function(value, key){
+                                        entries[key] = value;
+                                    });
+                                    // Compose email body
+                                    var body = '';
+                                    for (var key in entries) {
+                                        body += key + ': ' + entries[key] + '\n';
+                                    }
+                                    emailjs.send('service_25tljd8', 'template_i1t8wej', {
+                                        message: body,
+                                        reply_to: entries['email_id'] || '',
+                                        from_name: entries['first_name'] + ' ' + entries['last_name'] || ''
+                                    })
+                                    .then(function(response) {
+                                        form.style.display = 'none';
+                                        document.getElementById('thankYouMsg').style.display = 'block';
+                                    }, function(error) {
+                                        alert('There was an error sending the form. Please try again.');
+                                    });
+                                    return false;
+                                }
+                                </script>
+                            </div>
+                        </div>
+                    </div>
+                    <!--<div class="row mb-5 justify-content-center">
+                        <div class="col-md-4 mb-4">
+                            <div class="card shadow-sm h-100 p-4 text-center">
+                                <img src="images/icons/5.png" alt="Phone" style="width:48px;height:48px;object-fit:contain;" class="mb-2">
+                                <h4>Phone</h4>
+                                <p><a href="tel:918528723388">+91 85287 23388</a></p>
+                            </div>
+                        </div>
+                        <div class="col-md-4 mb-4">
+                            <div class="card shadow-sm h-100 p-4 text-center">
+                                <img src="images/icons/4.png" alt="Email" style="width:48px;height:48px;object-fit:contain;" class="mb-2">
+                                <h4>Email</h4>
+                                <p><a href="mailto:info@blueherbstech.com">info@blueherbstech.com</a></p>
+                            </div>
+                        </div>
+                        <div class="col-md-4 mb-4">
+                            <div class="card shadow-sm h-100 p-4 text-center">
+                                <img src="images/icons/1.png" alt="Address" style="width:48px;height:48px;object-fit:contain;" class="mb-2">
+                                <h4>Address</h4>
+                                <p>Lucknow, Uttar Pradesh, India</p>
+                            </div>
+                        </div>
+                    </div>-->
+                </div>
+            </section>
+        </main>
+
+        <footer class="site-footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-3 col-md-6 col-12 mx-auto">
+                    <img src="images/logo.png" class="logo-footer img-fluid" alt="">
+                </div>
+                <div class="col-lg-6 col-md-6 col-12 mx-auto">
+                    <!--<h5 class="site-footer-title mb-3">Quick Links</h5>-->
+                    <ul class="footer-menu">
+                        <li class="footer-menu-item"><a href="ReverseOsmosisSystems.html" class="footer-menu-link">Reverse Osmosis Systems (RO)</a></li>
+                        <li class="footer-menu-item"><a href="UltraFiltrationPlant.html" class="footer-menu-link">Ultra Filtration Plant (UF)</a></li>
+                        <li class="footer-menu-item"><a href="WaterTreatmentPlant.html" class="footer-menu-link">Water Treatment Plant (WTP)</a></li>
+                        <li class="footer-menu-item"><a href="SewageTreatmentPlant.html" class="footer-menu-link">Sewage Treatment Plant (STP)</a></li>
+                        <li class="footer-menu-item"><a href="EffluentTreatmentPlant.html" class="footer-menu-link">Effluent Treatment Plant (ETP)</a></li>
+                        <li class="footer-menu-item"><a href="OtherWaterTreatmentPlant.html" class="footer-menu-link">Other Water Treatment Plant</a></li>
+                        <li class="footer-menu-item"><a href="SwimmingPoolConstruction.html" class="footer-menu-link">Swimming Pool Construction</a></li>
+                        <li class="footer-menu-item"><a href="WasteWaterTreatmentComponents.html" class="footer-menu-link">Water Treatment Components</a></li>
+                        <li class="footer-menu-item"><a href="WasteWaterTreatmentComponents.html" class="footer-menu-link">Waste Water Treatment Components</a></li>
+                        <li class="footer-menu-item"><a href="SwimmingPoolComponents.html" class="footer-menu-link">Swimming Pool Components</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6 col-12 mx-auto">
+                    <!--<h5 class="site-footer-title mb-3">Contact Infomation</h5>-->
+                    <p class="d-flex mb-2">
+                        <img src="images/icons/phone.png" alt="Address" style="width:20px;height:20px;object-fit:contain;" class="me-2">
+                        <a href="tel: 918528723388" class="site-footer-link">91- 852 872 3388</a>
+                    </p>
+                    <p class="d-flex mb-2">
+                        <img src="images/icons/email.png" alt="Address" style="width:20px;height:20px;object-fit:contain;" class="me-2">
+                        <a href="mailto:info@blueherbstech.com" class="site-footer-link">info@blueherbstech.com</a>
+                    </p>
+                    <p class="d-flex mb-2">
+                        <img src="images/icons/map.png" alt="Address" style="width:20px;height:20px;object-fit:contain;" class="me-2">
+                        Kiran Enclave, Paikaramau, Lucknow, UP, India
+                    </p>
+                </div>
+            </div>
+        </div>
+        <div class="site-footer-bottom">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-6 col-md-7 col-12">
+                        <p class="copyright-text mb-0">Copyright © 2025 <a href="#">Blue Herbs Technology Pvt. Ltd.</a>
+                        Design by: <a href="#" target="_blank">inklife digital</a></p>
+                    </div>
+                    <div class="col-lg-6 col-md-5 col-12 d-flex justify-content-center align-items-center mx-auto">
+                        <ul class="social-icon">
+                            <li class="social-icon-item">
+                                <a href="http://x.com/blueherbstech" class="social-icon-link bi-twitter"></a>
+                            </li>
+                            <li class="social-icon-item">
+                                <a href="http://fb.me/blueherbstech" class="social-icon-link bi-facebook"></a>
+                            </li>
+                            <li class="social-icon-item">
+                                <a href="http://instagram.com/blueherbstech" class="social-icon-link bi-instagram"></a>
+                            </li>
+                            <li class="social-icon-item">
+                                <a href="http://youtube.com/blueherbstech" class="social-icon-link bi-youtube"></a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+        <a href="https://wa.me/918528723388" target="_blank" style="position: fixed; bottom: 20px; right: 20px; display: block; cursor: pointer;z-index: 1;color: #67d68a;">
+            <i class="bi-whatsapp h1"></i>
+        </a>
+
+        <!-- JAVASCRIPT FILES -->
+        <script src="js/jquery.min.js"></script>
+        <script src="js/bootstrap.min.js"></script>
+        <script src="js/jquery.sticky.js"></script>
+        <script src="js/counter.js"></script>
+        <script src="js/custom.js"></script>
+
+        <!-- Add EmailJS SDK -->
+        <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+        <script type="text/javascript">
+        (function() {
+          emailjs.init('Q9aTSn7xywjdf0VpB');
+        })();
+        </script>
+
+    </body>
+</html>

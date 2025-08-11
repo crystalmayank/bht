@@ -1,0 +1,473 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>About Us - Blue Herbs Tech Pvt. Ltd.</title>
+        <!-- CSS FILES -->        
+        <link href="css/bootstrap.min.css" rel="stylesheet">
+        <link href="css/bootstrap-icons.css" rel="stylesheet">
+        <link href="css/bht.css" rel="stylesheet">
+        <style>
+            body {
+                font-family: 'Metropolis', 'Segoe UI', Arial, sans-serif;
+                background: linear-gradient(135deg, #e3f2fd 0%, #bbdefb 100%);
+            }
+            .about-hero {
+                background: linear-gradient(135deg, #42a5f5 0%, #1e88e5 100%);
+                color: white;
+                padding: 80px 0 40px 0;
+                text-align: center;
+                position: relative;
+            }
+            .about-hero img {
+                width: 80px;
+                height: 80px;
+                margin-bottom: 18px;
+            }
+            .about-hero h1 {
+                font-size: 2.8rem;
+                font-weight: 700;
+                margin-bottom: 18px;
+            }
+            .about-hero p {
+                font-size: 1.2rem;
+                opacity: 0.95;
+                margin: 0 auto;
+                max-width: 700px;
+            }
+            .about-container {
+                max-width: 1100px;
+                margin: 0 auto;
+                background: #fff;
+                border-radius: 18px;
+                box-shadow: 0 6px 24px rgba(25, 118, 210, 0.08);
+                padding: 48px 32px 32px 32px;
+                margin-top: -60px;
+                position: relative;
+                z-index: 2;
+            }
+            .section-title {
+                color: #1976d2;
+                font-size: 2.1rem;
+                font-weight: 700;
+                margin-bottom: 32px;
+                text-align: center;
+            }
+            .overview-grid {
+                display: flex;
+                flex-wrap: wrap;
+                gap: 32px;
+                align-items: center;
+                margin-bottom: 32px;
+            }
+            .overview-text {
+                flex: 2;
+            }
+            .overview-image {
+                flex: 1;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+            }
+            .overview-image img {
+                width: 120px;
+                height: 120px;
+                object-fit: contain;
+            }
+            .stats-section {
+                display: flex;
+                gap: 32px;
+                justify-content: center;
+                margin: 40px 0 32px 0;
+            }
+            .stat-card {
+                background: #e3f2fd;
+                border-radius: 12px;
+                padding: 24px 32px;
+                text-align: center;
+                min-width: 120px;
+            }
+            .stat-number {
+                font-size: 2.1rem;
+                color: #1976d2;
+                font-weight: bold;
+            }
+            .stat-label {
+                color: #333;
+                font-size: 1rem;
+            }
+            .values-grid {
+                display: grid;
+                grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+                gap: 24px;
+                margin-bottom: 32px;
+            }
+            .value-item {
+                background: #f5faff;
+                border-radius: 12px;
+                padding: 24px 18px;
+                text-align: center;
+                box-shadow: 0 2px 8px rgba(25, 118, 210, 0.04);
+            }
+            .value-icon {
+                font-size: 2.2rem;
+                margin-bottom: 10px;
+            }
+            .cert-grid {
+                display: flex;
+                gap: 24px;
+                justify-content: center;
+                margin-bottom: 32px;
+            }
+            .cert-item {
+                background: #e3f2fd;
+                border-radius: 12px;
+                padding: 18px 24px;
+                text-align: center;
+                min-width: 160px;
+            }
+            .cert-badge {
+                background: #1976d2;
+                color: #fff;
+                border-radius: 50%;
+                width: 38px;
+                height: 38px;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                font-weight: bold;
+                margin: 0 auto 8px auto;
+                font-size: 1.1rem;
+            }
+            .team-section {
+                margin-top: 32px;
+            }
+            .team-member {
+                display: flex;
+                align-items: center;
+                gap: 18px;
+                background: #f5faff;
+                border-radius: 12px;
+                padding: 18px 24px;
+                max-width: 420px;
+                margin: 0 auto;
+            }
+            .member-avatar {
+                width: 54px;
+                height: 54px;
+                border-radius: 50%;
+                background: #1976d2;
+                color: #fff;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                font-size: 1.5rem;
+                font-weight: bold;
+            }
+            .footer {
+                background: #263238;
+                color: white;
+                padding: 40px 20px;
+                text-align: center;
+                margin-top: 60px;
+            }
+            .footer-content {
+                max-width: 1200px;
+                margin: 0 auto;
+            }
+            .footer p {
+                opacity: 0.8;
+            }
+            @media (max-width: 900px) {
+                .about-container {
+                    padding: 32px 8px 18px 8px;
+                }
+                .overview-grid {
+                    flex-direction: column;
+                    gap: 18px;
+                }
+                .stats-section {
+                    flex-direction: column;
+                    gap: 18px;
+                }
+                .cert-grid {
+                    flex-direction: column;
+                    gap: 18px;
+                }
+            }
+        </style>
+    </head>
+<body>
+        
+        <nav class="navbar navbar-expand-lg  shadow-lg">
+            <div class="container">
+                <a class="navbar-brand" href="index.html">
+                    <img src="images/logo.png" class="logo img-fluid" alt="">
+                    <span>
+                        
+                        <small></small>
+                    </span>
+                </a>
+
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link" href="index.html">Home</a>
+                        </li>
+
+                        <li class="nav-item dropdown">
+                            <a class="nav-link click-scroll dropdown-toggle" href="#" id="navbarLightDropdownMenuLink" role="button" data-bs-toggle="dropdown" aria-expanded="false">Products</a>
+
+                            <ul class="dropdown-menu dropdown-menu-light" aria-labelledby="navbarLightDropdownMenuLink">
+                                <li><a class="dropdown-item" href="ReverseOsmosisSystems.html">Reverse Osmosis Systems (RO)</a></li>
+                                <li><a class="dropdown-item" href="UltraFiltrationPlant.html">Ultra Filtration Plant (UF)</a></li>
+                                <li><a class="dropdown-item" href="WaterTreatmentPlant.html">Water Treatment Plant (WTP)</a></li>
+                                <li><a class="dropdown-item" href="SewageTreatmentPlant.html">Sewage Treatment Plant (STP)</a></li>
+                                <li><a class="dropdown-item" href="EffluentTreatmentPlant.html">Effluent Treatment Plant (ETP)</a></li>
+                                <li><a class="dropdown-item" href="OtherWaterTreatmentPlant.html">Other Water Treatment Plant</a></li>
+                                <li><a class="dropdown-item" href="SwimmingPoolConstruction.html">Swimming Pool Construction</a></li>
+                                <li><a class="dropdown-item" href="WaterTreatmentComponents.html">Water Treatment Components</a></li>
+                                <li><a class="dropdown-item" href="WasteWaterTreatmentComponents.html">Waste Water Treatment Components</a></li>                                
+                                <li><a class="dropdown-item" href="SwimmingPoolComponents.html">Swimming Pool Components</a></li>
+                                <li><a class="dropdown-item"></a></li>
+                            </ul>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="about.html">About</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="contact.html">Contact</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="services.html">Services</a>
+                        </li>
+
+                        <li class="nav-item ms-3">
+                            <a class="nav-link custom-btn custom-border-btn btn" href="joinus.html">Join Us</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    <main>
+        <section class="news-detail-header-section text-center">
+            <div class="section-overlay"></div>
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-12 col-12">
+                        <h1 class="text-white">About Blue Herbs Tech</h1>
+                        <!--<p class="text-white" style="font-size:1.2rem;opacity:0.95;">Leading manufacturer and supplier of water treatment solutions since 2009. Committed to providing clean, safe water for domestic, commercial, and industrial applications.</p>-->
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="section-padding">
+            <div class="container">
+                <h2 class="section-title">Our Company</h2>
+                <div class="row align-items-center mb-5">
+                    <div class="col-md-7 mb-4 mb-md-0">
+                        <div class="card shadow-sm p-4 h-100">
+                            <h2>Blue Herbs Technologies Pvt. Ltd.</h2>
+                            <p>Blue Herbs Technologies Private Limited is a leading manufacturer of RO Plant, Multiport Valve & Water Filter Housing since 2009 in Lucknow, Uttar Pradesh. We direct all our activities to cater to the expectations of customers by providing them excellent quality products as per their gratification.</p>
+                            <p>Our company specializes in manufacturing and supplying comprehensive water treatment solutions including RO systems, UV purifiers, water softeners, swimming pool equipment, and industrial treatment plants. We are committed to delivering high-quality products that ensure clean, safe, and pure water for all applications.</p>
+                            <p>With over a decade of experience in the water treatment industry, we have established ourselves as a trusted partner for residential, commercial, and industrial water treatment needs across India.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-5 text-center">
+                        <img src="images/about.jpg" alt="Blue Herbs Logo" class="news-block-top img-fluid">
+                    </div>
+                </div>
+                <div class="row mb-5 justify-content-center">
+                    <div class="col-md-3 col-6 mb-3">
+                        <div class="card shadow-sm text-center p-4 h-100">
+                            <div class="bi-calendar2-week h2 mb-2 text-primary"></div>
+                            <div class="stat-number">2009</div>
+                            <div class="stat-label">Founded</div>
+                        </div>
+                    </div>
+                    <div class="col-md-3 col-6 mb-3">
+                        <div class="card shadow-sm text-center p-4 h-100">
+                            <div class="bi-award h2 mb-2 text-primary"></div>
+                            <div class="stat-number">9001</div>
+                            <div class="stat-label">ISO Certified</div>
+                        </div>
+                    </div>
+                    <div class="col-md-3 col-6 mb-3">
+                        <div class="card shadow-sm text-center p-4 h-100">
+                            <div class="bi-graph-up-arrow h2 mb-2 text-primary"></div>
+                            <div class="stat-number">15+</div>
+                            <div class="stat-label">Years Experience</div>
+                        </div>
+                    </div>
+                </div>
+                <h2 class="section-title">Certifications & Standards</h2>
+                <div class="row mb-5 justify-content-center cert">
+                    <div class="col-md-4 mb-3">
+                        <div class="card shadow-sm text-center p-4 h-100">
+                            
+                            <h3>ISO : 9001-2015</h3>
+                            <img src="images/ISO9001-2015.jpg"  class="img-fluid mt-2" style="max-width: 100px;">
+                        </div>
+                    </div>
+                    <div class="col-md-4 mb-3">
+                        <div class="card shadow-sm text-center p-4 h-100">
+                            
+                            <h3>ISO : 45001-2018</h3>
+                            <img src="images/ISO45001-2018.jpg"  class="img-fluid mt-2" style="max-width: 100px;">
+                        </div>
+                    </div>
+                    <div class="col-md-4 mb-3">
+                        <div class="card shadow-sm text-center p-4 h-100">
+                            
+                            <h3>ISO : 14001-2015</h3>
+                            <img src="images/ISO14001-2015.jpg"  class="img-fluid mt-2" style="max-width: 100px;">
+                        </div>
+                    </div>
+                </div>
+                <h2 class="section-title">Our Values</h2>
+                <div class="row mb-5">
+                    <div class="col-md-4 mb-4">
+                        <div class="card shadow-sm h-100 p-4 text-center">
+                            <div class="bi-star-fill h2 mb-2 text-success"></div>
+                            <h3>Quality Excellence</h3>
+                            <p>We maintain the highest standards in manufacturing and service delivery, ensuring every product meets stringent quality requirements.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-4 mb-4">
+                        <div class="card shadow-sm h-100 p-4 text-center">
+                            <div class="bi-people-fill h2 mb-2 text-success"></div>
+                            <h3>Customer Focus</h3>
+                            <p>Our customers are at the heart of everything we do. We strive to exceed expectations and build lasting relationships.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-4 mb-4">
+                        <div class="card shadow-sm h-100 p-4 text-center">
+                            <div class="bi-lightbulb-fill h2 mb-2 text-success"></div>
+                            <h3>Innovation</h3>
+                            <p>We continuously invest in research and development to bring cutting-edge water treatment technologies to our customers.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-4 mb-4">
+                        <div class="card shadow-sm h-100 p-4 text-center">
+                            <div class="bi-globe2 h2 mb-2 text-success"></div>
+                            <h3>Environmental Responsibility</h3>
+                            <p>We are committed to sustainable practices and helping our customers reduce their environmental footprint.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-4 mb-4">
+                        <div class="card shadow-sm h-100 p-4 text-center">
+                            <div class="bi-gem h2 mb-2 text-success"></div>
+                            <h3>Transparency</h3>
+                            <p>We believe in honest business practices, clear communication, and building trust through transparency.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-4 mb-4">
+                        <div class="card shadow-sm h-100 p-4 text-center">
+                            <div class="bi-lightning-fill h2 mb-2 text-success"></div>
+                            <h3>Reliability</h3>
+                            <p>Our products and services are designed for long-term performance and dependability you can count on.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <h2 class="section-title">Our Team</h2>
+                <div class="row justify-content-center">
+                    <div class="col-md-6">
+                        <div class="card shadow-sm p-4 d-flex flex-row align-items-center">
+                            <img src="images/avatar/t1.png" alt="Gyan Prakash" class="rounded-circle me-4" style="width:70px;height:70px;object-fit:cover;">
+                            <div>
+                                <h3>Tanu Priya</h3>
+                                <p>Customer Relationship Manager - Dedicated to ensuring exceptional customer service and building strong client relationships.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-3 col-md-6 col-12 mx-auto">
+                    <img src="images/logo.png" class="logo-footer img-fluid" alt="">
+                </div>
+                <div class="col-lg-6 col-md-6 col-12 mx-auto">
+                    <!--<h5 class="site-footer-title mb-3">Quick Links</h5>-->
+                    <ul class="footer-menu">
+                        <li class="footer-menu-item"><a href="ReverseOsmosisSystems.html" class="footer-menu-link">Reverse Osmosis Systems (RO)</a></li>
+                        <li class="footer-menu-item"><a href="UltraFiltrationPlant.html" class="footer-menu-link">Ultra Filtration Plant (UF)</a></li>
+                        <li class="footer-menu-item"><a href="WaterTreatmentPlant.html" class="footer-menu-link">Water Treatment Plant (WTP)</a></li>
+                        <li class="footer-menu-item"><a href="SewageTreatmentPlant.html" class="footer-menu-link">Sewage Treatment Plant (STP)</a></li>
+                        <li class="footer-menu-item"><a href="EffluentTreatmentPlant.html" class="footer-menu-link">Effluent Treatment Plant (ETP)</a></li>
+                        <li class="footer-menu-item"><a href="OtherWaterTreatmentPlant.html" class="footer-menu-link">Other Water Treatment Plant</a></li>
+                        <li class="footer-menu-item"><a href="SwimmingPoolConstruction.html" class="footer-menu-link">Swimming Pool Construction</a></li>
+                        <li class="footer-menu-item"><a href="WasteWaterTreatmentComponents.html" class="footer-menu-link">Water Treatment Components</a></li>
+                        <li class="footer-menu-item"><a href="WasteWaterTreatmentComponents.html" class="footer-menu-link">Waste Water Treatment Components</a></li>
+                        <li class="footer-menu-item"><a href="SwimmingPoolComponents.html" class="footer-menu-link">Swimming Pool Components</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6 col-12 mx-auto">
+                    <!--<h5 class="site-footer-title mb-3">Contact Infomation</h5>-->
+                    <p class="d-flex mb-2">
+                        <img src="images/icons/phone.png" alt="Address" style="width:20px;height:20px;object-fit:contain;" class="me-2">
+                        <a href="tel: 918528723388" class="site-footer-link">91- 852 872 3388</a>
+                    </p>
+                    <p class="d-flex mb-2">
+                        <img src="images/icons/email.png" alt="Address" style="width:20px;height:20px;object-fit:contain;" class="me-2">
+                        <a href="mailto:info@blueherbstech.com" class="site-footer-link">info@blueherbstech.com</a>
+                    </p>
+                    <p class="d-flex mb-2">
+                        <img src="images/icons/map.png" alt="Address" style="width:20px;height:20px;object-fit:contain;" class="me-2">
+                        Kiran Enclave, Paikaramau, Lucknow, UP, India
+                    </p>
+                </div>
+            </div>
+        </div>
+        <div class="site-footer-bottom">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-6 col-md-7 col-12">
+                        <p class="copyright-text mb-0">Copyright © 2025 <a href="#">Blue Herbs Technology Pvt. Ltd.</a>
+                        Design by: <a href="#" target="_blank">inklife digital</a></p>
+                    </div>
+                    <div class="col-lg-6 col-md-5 col-12 d-flex justify-content-center align-items-center mx-auto">
+                        <ul class="social-icon">
+                            <li class="social-icon-item">
+                                <a href="http://x.com/blueherbstech" class="social-icon-link bi-twitter"></a>
+                            </li>
+                            <li class="social-icon-item">
+                                <a href="http://fb.me/blueherbstech" class="social-icon-link bi-facebook"></a>
+                            </li>
+                            <li class="social-icon-item">
+                                <a href="http://instagram.com/blueherbstech" class="social-icon-link bi-instagram"></a>
+                            </li>
+                            <li class="social-icon-item">
+                                <a href="http://youtube.com/blueherbstech" class="social-icon-link bi-youtube"></a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <a href="https://wa.me/918528723388" target="_blank" style="position: fixed; bottom: 20px; right: 20px; display: block; cursor: pointer;z-index: 1;color: #67d68a;">
+        <i class="bi-whatsapp h1"></i>
+    </a>
+    <!-- JAVASCRIPT FILES -->
+    <script src="js/jquery.min.js"></script>
+    <script src="js/bootstrap.min.js"></script>
+    <script src="js/jquery.sticky.js"></script>
+    <script src="js/click-scroll.js"></script>
+    <script src="js/counter.js"></script>
+    <script src="js/custom.js"></script>
+</body>
+</html>
+
